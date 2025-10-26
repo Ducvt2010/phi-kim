@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chấm điểm phát âm - Phi kim</title>
+<style>
+  body {
+    background-color: #c5f5b1; /* nền xanh nhạt */
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  h2 {
+    color: red;
+    font-weight: bold;
+  }
+  table {
+    border-collapse: collapse;
+    width: 85%;
+    margin: auto;
+    background-color: #f4ffdd;
+    font-size: 20px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+    border-radius: 10px;
+  }
+  th, td {
+    border: 2px solid #94cc6b;
+    padding: 10px;
+    text-align: center;
+  }
+  th {
+    background-color: #c9f9a5;
+  }
+  img {
+    width: 150px;
+    border-radius: 10px;
+  }
+  button {
+    font-size: 18px;
+    padding: 6px 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: #eaffc1;
+    transition: background-color 0.2s;
+  }
+  button:hover {
+    background-color: #d6ffad;
+  }
+  .ipa {
+    color: red;
+    font-weight: bold;
+  }
+</style>
+</head>
+
+<body>
+<h2>5.3. PHI KIM HAY GẶP</h2>
+
+<table>
+  <tr>
+    <th>Tên nguyên tố</th>
+    <th>KHHH</th>
+    <th>Hình ảnh</th>
+    <th>Phiên âm</th>
+    <th>Nghe mẫu</th>
+    <th>Đọc lại</th>
+    <th>Điểm</th>
+  </tr>
+
+  <tr>
+    <td>Carbon</td>
+    <td>C</td>
+    <td><img src="videos/Carbon.jpg" alt="Carbon"></td>
+    <td class="ipa">/ˈkɑː.bən/</td>
+    <td><button onclick="speak('Carbon')">🔊</button></td>
+    <td><button onclick="check('Carbon',0)">🎙️</button></td>
+    <td id="score0">-</td>
+  </tr>
+
+  <tr>
+    <td>Hydrogen</td>
+    <td>H</td>
+    <td><img src="videos/Hydrogen.jpg" alt="Hydrogen"></td>
+    <td class="ipa">/ˈhaɪ.drə.dʒən/</td>
+    <td><button onclick="speak('Hydrogen')">🔊</button></td>
+    <td><button onclick="check('Hydrogen',1)">🎙️</button></td>
+    <td id="score1">-</td>
+  </tr>
+
+  <tr>
+    <td>Oxygen</td>
+    <td>O</td>
+    <td><img src="videos/Oxygen.jpg" alt="Oxygen"></td>
+    <td class="ipa">/ˈɒk.sɪ.dʒən/</td>
+    <td><button onclick="speak('Oxygen')">🔊</button></td>
+    <td><button onclick="check('Oxygen',2)">🎙️</button></td>
+    <td id="score2">-</td>
+  </tr>
+
+  <tr>
+    <td>Nitrogen</td>
+    <td>N</td>
+    <td><img src="videos/Nitrogen.jpg" alt="Nitrogen"></td>
+    <td class="ipa">/ˈnaɪ.trə.dʒən/</td>
+    <td><button onclick="speak('Nitrogen')">🔊</button></td>
+    <td><button onclick="check('Nitrogen',3)">🎙️</button></td>
+    <td id="score3">-</td>
+  </tr>
+
+  <tr>
+    <td>Sulfur</td>
+    <td>S</td>
+    <td><img src="videos/Sulfur.jpg" alt="Sulfur"></td>
+    <td class="ipa">/ˈsʌl.fər/</td>
+    <td><button onclick="speak('Sulfur')">🔊</button></td>
+    <td><button onclick="check('Sulfur',4)">🎙️</button></td>
+    <td id="score4">-</td>
+  </tr>
+
+  <tr>
+    <td>Phosphorus</td>
+    <td>P</td>
+    <td><img src="videos/Phosphorus.jpg" alt="Phosphorus"></td>
+    <td class="ipa">/ˈfɒs.fər.əs/</td>
+    <td><button onclick="speak('Phosphorus')">🔊</button></td>
+    <td><button onclick="check('Phosphorus',5)">🎙️</button></td>
+    <td id="score5">-</td>
+  </tr>
+
+  <tr>
+    <td>Chlorine</td>
+    <td>Cl</td>
+    <td><img src="videos/Chlorine.jpg" alt="Chlorine"></td>
+    <td class="ipa">/ˈklɔː.riːn/</td>
+    <td><button onclick="speak('Chlorine')">🔊</button></td>
+    <td><button onclick="check('Chlorine',6)">🎙️</button></td>
+    <td id="score6">-</td>
+  </tr>
+
+  <tr>
+    <td>Bromine</td>
+    <td>Br</td>
+    <td><img src="videos/Bromine.jpg" alt="Bromine"></td>
+    <td class="ipa">/ˈbrəʊ.miːn/</td>
+    <td><button onclick="speak('Bromine')">🔊</button></td>
+    <td><button onclick="check('Bromine',7)">🎙️</button></td>
+    <td id="score7">-</td>
+  </tr>
+
+  <tr>
+    <td>Iodine</td>
+    <td>I</td>
+    <td><img src="videos/Iodine.jpg" alt="Iodine"></td>
+    <td class="ipa">/ˈaɪ.ə.diːn/</td>
+    <td><button onclick="speak('Iodine')">🔊</button></td>
+    <td><button onclick="check('Iodine',8)">🎙️</button></td>
+    <td id="score8">-</td>
+  </tr>
+
+  <tr>
+    <td>Fluorine</td>
+    <td>F</td>
+    <td><img src="videos/Fluorine.jpg" alt="Fluorine"></td>
+    <td class="ipa">/ˈflʊə.riːn/</td>
+    <td><button onclick="speak('Fluorine')">🔊</button></td>
+    <td><button onclick="check('Fluorine',9)">🎙️</button></td>
+    <td id="score9">-</td>
+  </tr>
+
+  <tr>
+    <td>Silicon</td>
+    <td>Si</td>
+    <td><img src="videos/Silicon.jpg" alt="Silicon"></td>
+    <td class="ipa">/ˈsɪl.ɪ.kən/</td>
+    <td><button onclick="speak('Silicon')">🔊</button></td>
+    <td><button onclick="check('Silicon',10)">🎙️</button></td>
+    <td id="score10">-</td>
+  </tr>
+
+</table>
+
+<script>
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = "en-US";
+  speechSynthesis.speak(utter);
+}
+
+function levenshtein(a, b) {
+  a = a || ""; b = b || "";
+  const m = a.length, n = b.length;
+  const dp = Array.from({length: m + 1}, () => Array(n + 1).fill(0));
+  for (let i = 0; i <= m; i++) dp[i][0] = i;
+  for (let j = 0; j <= n; j++) dp[0][j] = j;
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i-1] === b[j-1] ? 0 : 1;
+      dp[i][j] = Math.min(dp[i-1][j]+1, dp[i][j-1]+1, dp[i-1][j-1]+cost);
+    }
+  }
+  return dp[m][n];
+}
+
+function check(expected, id) {
+  const rec = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+  rec.lang = "en-US";
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+  const cell = document.getElementById("score" + id);
+  cell.innerText = "🎤...";
+  cell.style.color = "black";
+  let timeout = setTimeout(() => {
+    try { rec.stop(); } catch(e){}
+    cell.innerText = "0%";
+    cell.style.color = "red";
+  }, 7000);
+  rec.onresult = (e) => {
+    clearTimeout(timeout);
+    const said = e.results[0][0].transcript.toLowerCase().trim();
+    const expectedText = expected.toLowerCase();
+    const normalize = s => s.replace(/[^a-z\s]/g,"").replace(/\s+/g," ").trim();
+    const s1 = normalize(said), s2 = normalize(expectedText);
+    const dist = levenshtein(s1, s2);
+    const maxLen = Math.max(s1.length, s2.length);
+    const sim = maxLen ? (1 - dist/maxLen) : 0;
+    let score = 0;
+    if (sim >= 0.95) score = 100;
+    else if (sim >= 0.75) score = 80;
+    else if (sim >= 0.5) score = 50;
+    else if (sim >= 0.25) score = 25;
+    cell.innerText = Math.round(score) + "%";
+    cell.style.color = score === 100 ? "green" :
+                       score >= 80 ? "orange" :
+                       score >= 50 ? "goldenrod" : "red";
+  };
+  rec.onerror = () => {
+    clearTimeout(timeout);
+    cell.innerText = "0%";
+    cell.style.color = "red";
+  };
+  rec.start();
+}
+</script>
+</body>
+</html>
